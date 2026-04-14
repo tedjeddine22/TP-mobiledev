@@ -1,0 +1,70 @@
+# Nom de l'application Flutter
+name: flutter_application_1
+
+# Description du projet
+description: "A new Flutter project."
+
+# Cette ligne empêche la publication accidentelle sur pub.dev
+# Supprimez-la si vous souhaitez publier votre package
+publish_to: 'none'
+
+# Définition de la version de l'application
+# Format : version_name+version_code (ex: 1.0.0+1)
+# - Sur Android : versionName + versionCode
+# - Sur iOS     : CFBundleShortVersionString + CFBundleVersion
+# - Sur Windows : major.minor.patch + build suffix
+version: 1.0.0+1
+
+# Environnement Dart requis
+environment:
+  sdk: ^3.11.0  # Version minimale du SDK Dart requise
+
+# ─────────────────────────────────────────────
+# DÉPENDANCES PRINCIPALES
+# Packages nécessaires au fonctionnement de l'app
+# ─────────────────────────────────────────────
+dependencies:
+  flutter:
+    sdk: flutter  # SDK Flutter obligatoire
+
+  # Icônes style iOS (Cupertino)
+  cupertino_icons: ^1.0.8
+
+# ─────────────────────────────────────────────
+# DÉPENDANCES DE DÉVELOPPEMENT
+# Utilisées uniquement pendant le développement
+# ─────────────────────────────────────────────
+dev_dependencies:
+  flutter_test:
+    sdk: flutter  # Package de tests unitaires Flutter
+
+  # Package de règles de lint recommandées par Flutter
+  # Activé dans le fichier analysis_options.yaml
+  flutter_lints: ^6.0.0
+
+# ─────────────────────────────────────────────
+# CONFIGURATION FLUTTER
+# ─────────────────────────────────────────────
+flutter:
+
+  # Active les icônes Material Design dans l'application
+  uses-material-design: true
+
+  # Déclaration des ressources (images, fichiers, etc.)
+  # Tous les fichiers listés ici seront inclus dans l'application
+  assets:
+    - images/bale.png  # Image de la balle de foin
+    - images/ball.png  # Image du ballon
+
+  # Exemple d'ajout de polices personnalisées (décommentez si besoin) :
+  # fonts:
+  #   - family: Schyler
+  #     fonts:
+  #       - asset: fonts/Schyler-Regular.ttf
+  #       - asset: fonts/Schyler-Italic.ttf
+  #         style: italic
+  #   - family: Trajan Pro
+  #     fonts:
+  #       - asset: fonts/TrajanPro.ttf
+  #       - asset: fonts/TrajanPro_Bold.ttf
+  #         weight: 700
