@@ -1,6 +1,7 @@
 # botcamp_app
 
 A new Flutter project.
+https://mbbootcamp.vercel.app/bootcamp
 
 ## Getting Started
 
